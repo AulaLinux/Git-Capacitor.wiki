@@ -1,4 +1,4 @@
-### Qué es Git y qué no es Git
+## Qué es Git y qué no es Git
 > Git, ese gran desconocido
 
 Git es un __sistema de control de versiones__ creado por el mismísimo Linus Torvalds.
@@ -18,7 +18,7 @@ y muchos [otros servicios web](https://git.wiki.kernel.org/index.php/GitHosting)
     <dd>Un sitio donde se guardan cosas.</dd>
 </dl>
 
-### Diff y Patch
+## Diff y Patch
 > Los abuelos del control de versiones
 
 Antiguamente no existía nada de control de versiones y los programadores tenía que trabajar bastante a pelo.
@@ -84,37 +84,8 @@ hacen de Jack un chico aburrido.
 ```
 
 
-#### Homer.txt
 
-* `homer.txt`:
-```
-Sin tele y sin cerveza Homer pierde la cabeza
-```
-
-
-* `diff jack.txt homer.txt > doh.patch`
-
-* `cat doh.patch`:
-```
-1,2c1
-< Mucho trabajar y poco jugar 
-< hacen de Jack un chico aburrido.
----
-> Sin tele y sin cerveza, Homer pierde la cabeza
-```
-
-
-_En las líneas 1 y 2 de `jack.txt` se produce un cambio de línea por la primera línea de `homer.txt`_
-
-* `patch jack.txt < doh.patch`
-
-* `cat jack.txt`:
-```
-Sin tele y sin cerveza, Homer pierde la cabeza
-```
-
-
-### Empezando un repo
+## Empezando un repo
 > Instalación y primeros pasos
 
 ¡Ya estamos preparados para empezar un repositorio!
@@ -140,15 +111,14 @@ Lo que hace este comando es habilitar el repositorio remoto llamado _origin_ (au
 
 ¡Ahora nuestro repo local y el remoto ya está conectados!
 
-#### Clonar un repositorio
+### Clonar un repositorio
 > The easy way
 
 Si lo que queremos es bajarnos un repositorio que ya existe, lo tenemos fácil con `git clone <url_repo>`.
 
 Y configuramos nuestras credenciales: `git config user.name AulaLinux`; `git config user.email aulalinux@uib.es`.
 
-### Estructura de Git
-> _The cake is a lie_
+## Estructura de Git
 
 Git no es más que un grafo dirigido (dígrafo), en concreto un árbol.
 
@@ -160,7 +130,7 @@ Esta es la estructura de un repositorio cualquiera de Git:
 
 * `HEAD`: Es un puntero que dice dónde está el útimo commit.
 
-#### El commit
+### El commit
 
 El commit es la __estructura más importante de Git__, un commit es el punto de referencia de los cambios que hay en el repositorio. Cada commit representa un cambio en el repositorio y en un conjunto de archivos.
 
@@ -178,7 +148,7 @@ _Los commits sólo pueden ver a su commit padre._
 
 _Git < commit < mensaje = El mensaje es lo más importante._
 
-### Ciclo de los archivos
+## Ciclo de los archivos
 > ¡Todos a escena!
 
 Trabajar con Git es muy similar a hacer una película o una obra de teatro, hay hasta un escenario.
@@ -199,7 +169,7 @@ Los archivos están en el repositorio, luego pueden salir a escena y si han camb
 
 Todos estos cambios quedan registrados sobre la rama en la que se hacen
 
-#### Ignorar archivos
+### Ignorar archivos
 A veces no queremos que nuestros archivos pertenezcan al repositorio, pero son necesarios para el proyecto: un archivo de configuración, un archivo de base de datos, un xml inútil etc.
 
 Para que estos archivos no queden trackeados con Git, existe un archivo especial llamado `.gitignore`. En él guardamos el path de los archivos que no queramos que Git _trackee_ para que entre en el ciclo de los archivos.
@@ -214,7 +184,7 @@ lista_compra.md
 
 _Si no existe el archivo deberemos crearlo nosotros mismos, Git sabrá qué hacer_
 
-### Workflow
+## Workflow
 
 * `git status`: Comprueba el estado de un repostiorio.
 
@@ -228,7 +198,7 @@ Ahora introducimos comando de Git que interactúan con el repositorio remoto.
 
 <hr>
 
-##### Cosas interesantes para aprender más sobre Git
+#### Cosas interesantes para aprender más sobre Git
 
 Hasta aquí un tutorial muy básico para que puedas empezar con Git desde 0 hasta 88mph, pero Git tiene muchísimo más:
 
@@ -240,7 +210,7 @@ Hasta aquí un tutorial muy básico para que puedas empezar con Git desde 0 hast
 
 * [Git Cheatsheet](http://ndpsoftware.com/git-cheatsheet.html)
 
-__Cosas serias__
+#### Cosas serias
 
 * [Git from the bottom up](https://jwiegley.github.io/git-from-the-bottom-up/)
 
