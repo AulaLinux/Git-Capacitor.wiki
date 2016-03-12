@@ -1,13 +1,9 @@
-# Git Capacitor
-
-![git](https://raw.githubusercontent.com/wiki/AulaLinux/Git-Capacitor/images/git.png)
-
 ### Qué es Git y qué no es Git
 > Git, ese gran desconocido
 
 Git es un __sistema de control de versiones__ creado por el mismísimo Linus Torvalds.
 
-![torvalds](https://raw.githubusercontent.com/wiki/AulaLinux/Git-Capacitor/images/torvalds.gif)
+![git](https://raw.githubusercontent.com/wiki/AulaLinux/Git-Capacitor/images/git.png)
 
 Un sistema de control de versiones es básicamente un control del historial de
 archivos. Dicho historial puede ser modificado mediante los comandos de Git.
@@ -197,7 +193,7 @@ Un archivo puede tener 4 estados en un repositorio (_Realmente puede tener más 
 
 * `modified`: El archivo ha sido modificado desde el último commit.
 
-<img src="images/lifecicle.png"/>
+![lifecicle](https://raw.githubusercontent.com/wiki/AulaLinux/Git-Capacitor/images/lifecicle.png)
 
 Los archivos están en el repositorio, luego pueden salir a escena y si han cambiado desde la última escena entonces pasan a estar modificados. Si decidimos grabar el escenario estaremos haciendo un commit y quedará registrado el cambio.
 
