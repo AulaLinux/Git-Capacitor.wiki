@@ -3,7 +3,7 @@
 
 Git es un __sistema de control de versiones__ creado por el mismísimo Linus Torvalds.
 
-![git](https://raw.githubusercontent.com/wiki/AulaLinux/Git-Capacitor/images/git.png)
+<div align="center"><img src="https://raw.githubusercontent.com/wiki/AulaLinux/Git-Capacitor/images/git.png"/></div>
 
 Un sistema de control de versiones es básicamente un control del historial de
 archivos. Dicho historial puede ser modificado mediante los comandos de Git.
@@ -11,7 +11,8 @@ archivos. Dicho historial puede ser modificado mediante los comandos de Git.
 [GitHub](https://github.com) es una __página web__ que hace un hosting gratuito de Git, al igual que [BitBucket](bitbucket.com)
 y muchos [otros servicios web](https://git.wiki.kernel.org/index.php/GitHosting). Estas webs __no son Git__.
 
-![github](https://raw.githubusercontent.com/wiki/AulaLinux/Git-Capacitor/images/github.jpg)
+<div align="center">
+<img src="https://raw.githubusercontent.com/wiki/AulaLinux/Git-Capacitor/images/github.jpg"/></div>
 
 <dl>
     <dt><i>Repositorio</i></dt>
