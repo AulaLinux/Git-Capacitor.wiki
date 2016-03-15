@@ -3,7 +3,7 @@
 
 Bien, pues con la teoría clara vamos a hacer "nuestra propia" película:
 
-![back_to_the_future](https://raw.github.com/AulaLinux/Git-Capacitor/wiki/back.png)
+![back_to_the_future](https://raw.github.com/AulaLinux/Git-Capacitor/wiki/images/back.png)
 
 Lo primero que haremos es bajarnos el repositorio `https://github.com/AulaLinux/Git-Capacitor.git`. Para ello, nos situaremos en un directorio de nuestro ordenador y ejecutaremos:
 
