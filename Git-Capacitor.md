@@ -3,7 +3,7 @@
 
 Bien, pues con la teoría clara vamos a hacer "nuestra propia" película:
 
-![back_to_the_future](https://raw.github.com/AulaLinux/Git-Capacitor/wiki/images/back.jpg)
+![back](https://raw.githubusercontent.com/wiki/AulaLinux/Git-Capacitor/images/back.jpg)
 
 Lo primero que haremos es bajarnos el repositorio `https://github.com/AulaLinux/Git-Capacitor.git`. Para ello, nos situaremos en un directorio de nuestro ordenador y ejecutaremos:
 
@@ -21,9 +21,15 @@ Biff.md
 
 Hmm, parece que aquí ya han pasado cosas, veamos qué exactamente:
 
-* `git log`: Muestra el historial de commits, aquí es donde es sumamente importante poner un mensaje adecuado en el commit.
-
 ```
+git log
+
+commit 9b1359e34200be20e1cf300da15febcab63bad1e
+Author: Pablo <pablo.riutort@gmail.com>
+Date:   Mon Mar 14 20:19:36 2016 +0100
+
+    1985: Doc Brown inventa la máquina del tiempo
+
 commit 8a37eac09965603ab24bb44a88db697202f47ed1
 Author: Pablo <pablo.riutort@gmail.com>
 Date:   Mon Mar 14 20:03:55 2016 +0100
@@ -41,6 +47,7 @@ Author: Pablo Riutort <pablo.riutort@gmail.com>
 Date:   Sat Mar 12 19:59:21 2016 +0100
 
     Initial commit
+
 ```
 
 Una historia interesante, continuemos la nuestra. Crearemos a `Marty.md`:
@@ -67,7 +74,7 @@ Doc le dice a Marty que ha inventado una máquina del tiempo... a partir de un D
 git checkout -b 1955 HEAD~2
 ```
 
-![DeLorean]()
+![DeLorean](https://raw.githubusercontent.com/wiki/AulaLinux/Git-Capacitor/images/delorean.jpg)
 
 Wow! ¿Qué ha sido eso?
 
