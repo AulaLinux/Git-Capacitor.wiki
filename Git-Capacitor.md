@@ -78,9 +78,9 @@ git checkout -b 1955 HEAD~2
 
 Wow! ¿Qué ha sido eso?
 
-`git log`:
-
 ```
+git log
+
 commit 6c76afce5b183b3cee6ccd3f617ef1a53dd69285
 Author: Pablo <pablo.riutort@gmail.com>
 Date:   Mon Mar 14 20:00:16 2016 +0100
