@@ -193,9 +193,13 @@ _Si no existe el archivo deberemos crearlo nosotros mismos, Git sabrá qué hace
 
 * `git commit -m <mensaje> <path>`: Crea un commit de lo que hay en el escenario.
 
-Ahora introducimos comando de Git que interactúan con el repositorio remoto.
+Ahora introducimos comandos de Git que interactúan con el repositorio remoto.
 
-* `git push <repositorio_remoto> <rama_remota>`
+* `git pull <repositorio_remoto> <rama_remota>`: Sincroniza o baja los cambios del repositorio remoto a nuestro repositorio local.
+
+* `git push <repositorio_remoto> <rama_remota>`: Sincroniza o sube los cambios locales con los del repositorio remoto.
+
+Es buena práctica hacer siempre un pull antes de un push.
 
 <hr>
 
