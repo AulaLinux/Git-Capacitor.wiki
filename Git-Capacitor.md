@@ -1,4 +1,3 @@
-# Git-Capacitor
 > _¿Roads? Where we are going we don't need roads..._
 
 Bien, pues con la teoría clara vamos a hacer "nuestra propia" película:
@@ -342,3 +341,54 @@ Fast-forward
 Y ya hemos terminado! En nuestra rama master tenemos la historia que queríamos.
 
 ![scott](https://raw.githubusercontent.com/wiki/AulaLinux/Git-Capacitor/images/great_scott.jpg)
+
+## Distribución de la película
+Si quisiéramos que los demás vieran nuestra película e incluso que puedan añadir sus propias ideas, debemos subirlas a un repositorio remoto.
+
+Como hemos clonado nuestro repositorio ya tendremos configurada al menos una rama remota, típicamente `origin master`.
+
+`origin master` indica el repositorio remoto: _origin_ es el nombre por defecto, pero se pueden añadir los que queramos e incluso cambiarles el nombre. 
+Aquí `master` hace referencia a la rama del repo remoto cuya copia es sobre la que hemos estado trabajando en local.
+
+Para sincronizar la rama local con la de master primero nos bajaremos los posibles cambios que haya habido y luego compartiremos los nuestros:
+
+```
+git pull origin master
+git push origin master
+````
+
+### Gestión de ramas remotas
+Podemos compartir todo tipo de ramas, no solo master. si quisiéramos compartir la rama `1955` sería tan sencillo como
+```
+git push origin 1955
+```
+En general el comando es: `git push <repo_remoto> <rama>`.
+
+De la misma forma nos bajaremos ramas remotas con `git pull <repo_remoto> <rama>`.
+
+Finalmente, si hemos acabado con nuestra rama podemos borrarla de nuestro repositorio local con:
+```
+git branch -d <nombre_rama>
+```
+Y del remoto con
+```
+git push origin :<nombre_rama>
+```
+
+### Gestión de repositorios
+A veces podremos tener varias conexiones a otros repos, si quisiéramos conectar nuestro repo a otro repositorio de Git lo haremos así:
+```
+git remote add <nombre_repo_remoto> <url_repositorio>
+```
+
+Supongamos que queremos subir nuestra película al repositorio de `https://delorean@outatime.com:hill-valley.git`:
+```
+git remote add hill-valley https://delorean@outatime.com:hill-valley.git
+```
+
+Podemos ver el listado de repositorio con `git remote -v`.
+
+Para borrar una conexión a un repositorio remoto lo haremos con:
+```
+git remote rm <repo_remoto>
+```
