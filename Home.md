@@ -95,7 +95,7 @@ hacen de Jack un chico aburrido.
 2. Iniciamos Git en una carpeta que deseemos trackear con `git init`
 3. Configuramos nuestras credenciales: `git config user.name AulaLinux`; `git config user.email aulalinux@uib.es`.
 
-En este punto deberíamos ver la carpeta `.git` ejecutando `ls -a`. Dentro de este directorio se encuentra todo el repositorio de Git, si se borra entonces la carpeta deja de ser un repostiorio y pasa a ser un directorio normal.
+En este punto deberíamos ver la carpeta `.git` ejecutando `ls -a`. Dentro de este directorio se encuentra todo el repositorio de Git, si se borra entonces la carpeta deja de ser un repositorio y pasa a ser un directorio normal.
 
 Un repo consta de dos partes, la __local__ y la __remota__.
 
@@ -104,9 +104,9 @@ La local es la de tu ordenador personal, la remota es de un servidor, en este ca
 Git puede "sincronizar" tus cambios del repo local con el remoto, así otro programador podrá verlos o incluso tú mismo en otro ordenador y siempre tendrás una __copia en la nube__.
 
 Para conectar nuestro repositorio local con el remoto necesitamos una url, la de este repositorio es:
-``
+`https://github.com/AulaLinux/Git-Capacitor.git`
 
-`git remote add origin `
+`git remote add origin https://github.com/AulaLinux/Git-Capacitor.git`
 
 Lo que hace este comando es habilitar el repositorio remoto llamado _origin_ (aunque podrías llamarlo como quieras).
 
