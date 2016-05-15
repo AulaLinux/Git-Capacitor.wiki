@@ -81,7 +81,7 @@ patch jack.txt < diferencias.patch
 Y si finalmente abrimos el archivo `jack.txt`, veremos que se han efectuado nuestros cambios:
 ```
 Mucho trabajar y poco jugar 
-hacen de Jack un chico aburrido.
+hacen de Stewie un chico aburrido.
 ```
 
 
