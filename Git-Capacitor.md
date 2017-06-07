@@ -265,7 +265,6 @@ Date:   Tue Mar 15 18:06:15 2016 +0100
 ```
 
 Perfecto, ahora hagamos que George y Lorraine vuelvan a enamorarse.
-![johnny](https://raw.githubusercontent.com/wiki/AulaLinux/Git-Capacitor/images/1955-alt/johhny.jpg)
 
 ```
 Lorraine
