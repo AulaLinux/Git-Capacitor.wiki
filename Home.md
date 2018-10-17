@@ -223,8 +223,6 @@ Hasta aquí un tutorial muy básico para que puedas empezar con Git desde 0 hast
 
 ---
 
-##### ¿Preguntas?
-Hemos habilitado los [issues](https://github.com/AulaLinux/Git-Capacitor/issues) de este repo a modo de foro para que preguntéis lo que queráis.
 
 ## Git-Capacitor
 Para un demostración práctica, visita la página de [Git-Capacitor](Git-Capacitor) de esta misma wiki.
